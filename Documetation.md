@@ -7,6 +7,5 @@ Korisnik moze da filtiria pretragu restorana po gradovima, tipu lokala i nazivu.
 Administrator moze da dodaje, brise i menja podatke o sledecim stvarima: lokali, korisnici, slike lokala, stolovi lokala, meniji lokala, gradovi u kojima se lokal nalazi. I ima uvid u sve podatke.
 
 
-
-
+<a href="https://ibb.co/HhQ5CrT"><img src="https://i.ibb.co/HhQ5CrT/Capture.png" alt="Capture" border="0"></a>
  
