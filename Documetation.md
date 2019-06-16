@@ -1,4 +1,4 @@
-Projekat ReserveYourSpot predstavlja aplikaciju koja omogucava uvodi u sve vrste lokala(restoran, kafic i klub). 
+Projekat ReserveYourSpot predstavlja aplikaciju koja omogucava uvid u sve vrste lokala(restoran, kafic i klub). 
 
 Ulogovani korisnik ima mogucnost da resevise zeljeni sto za odabrani lokal, ukoliko taj sto vec nije rezervisan za dato vreme. Prilikom rezervacije korisnik unosi broj gostiju koji dolazi u taj lokal i vreme rezervacije. Rezervacija moze biti ponistena, ali ne i sat vremena pre pocetka te rezervacije. Korisnik takodje ima mogucnost da objavi svoje utiske, slike i recenziju za oredjeni lokal. 
 
